@@ -1,0 +1,64 @@
+{
+ "hot-dry": {
+  "model_mae_c": 1.19,
+  "last_value_mae_c": 1.99
+ },
+ "temperate": {
+  "model_mae_c": 1.19,
+  "last_value_mae_c": 1.85
+ },
+ "cool": {
+  "model_mae_c": 1.19,
+  "last_value_mae_c": 1.8
+ },
+ "_demo_preview": {
+  "seed": 7,
+  "hour": 4700,
+  "steps": 6,
+  "energy_cap_kwh_per_kwh_it": 0.6,
+  "sites": {
+   "hot-dry": {
+    "current_c": 30.8,
+    "predictions_c": [
+     30.0,
+     28.2,
+     26.5,
+     25.0,
+     23.9,
+     23.3
+    ],
+    "cooling_mode": "hybrid",
+    "water_l_per_kwh_it": 1.075,
+    "extra_kwh_per_kwh_it": 0.28200000000000003
+   },
+   "temperate": {
+    "current_c": 21.3,
+    "predictions_c": [
+     20.9,
+     19.7,
+     18.4,
+     17.4,
+     16.6,
+     16.1
+    ],
+    "cooling_mode": "dry",
+    "water_l_per_kwh_it": 0.0,
+    "extra_kwh_per_kwh_it": 0.40384
+   },
+   "cool": {
+    "current_c": 15.9,
+    "predictions_c": [
+     15.0,
+     14.0,
+     13.0,
+     12.2,
+     11.5,
+     11.1
+    ],
+    "cooling_mode": "dry",
+    "water_l_per_kwh_it": 0.0,
+    "extra_kwh_per_kwh_it": 0.3
+   }
+  }
+ }
+}

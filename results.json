@@ -1,0 +1,58 @@
+{
+ "no_energy_limit": {
+  "Baseline: always wet, nearest site": {
+   "onsite_saved_pct": 0.0,
+   "total_saved_pct": 0.0,
+   "weighted_saved_pct": 0.0,
+   "extra_kwh_per_kwh": 0.0
+  },
+  "Cooling control only": {
+   "onsite_saved_pct": 88.9041095890411,
+   "total_saved_pct": 60.25851630030799,
+   "weighted_saved_pct": 77.79482743973666,
+   "extra_kwh_per_kwh": 0.30794012785388164
+  },
+  "Routing only": {
+   "onsite_saved_pct": 0.0,
+   "total_saved_pct": 0.0,
+   "weighted_saved_pct": 56.25,
+   "extra_kwh_per_kwh": 0.0
+  },
+  "HydraAI: routing + control": {
+   "onsite_saved_pct": 99.01369863013699,
+   "total_saved_pct": 70.09132080280347,
+   "weighted_saved_pct": 90.3453185727939,
+   "extra_kwh_per_kwh": 0.3109155616438357
+  }
+ },
+ "energy_limit_0.10": {
+  "Baseline: always wet, nearest site": {
+   "onsite_saved_pct": 0.0,
+   "total_saved_pct": 0.0,
+   "weighted_saved_pct": 0.0,
+   "extra_kwh_per_kwh": 0.0
+  },
+  "Cooling control only": {
+   "onsite_saved_pct": 0.0,
+   "total_saved_pct": 0.0,
+   "weighted_saved_pct": 0.0,
+   "extra_kwh_per_kwh": 0.0
+  },
+  "Routing only": {
+   "onsite_saved_pct": 0.0,
+   "total_saved_pct": 0.0,
+   "weighted_saved_pct": 56.25,
+   "extra_kwh_per_kwh": 0.0
+  },
+  "HydraAI: routing + control": {
+   "onsite_saved_pct": 0.0,
+   "total_saved_pct": 0.0,
+   "weighted_saved_pct": 56.25,
+   "extra_kwh_per_kwh": 0.0
+  }
+ },
+ "uncertainty_weighted_saved_pct_90": [
+  76.85219317436764,
+  94.72832209252084
+ ]
+}
