@@ -1,122 +1,367 @@
-# HydraAI: water-aware AI serving and cooling control
+# 💧 HydraAI
+## AI-Powered Water-Aware Control Layer for Sustainable AI Data Centers
 
-HydraAI is a competition demo for an AI-powered control layer that coordinates
-cooling mode and workload routing using water scarcity, temperature, energy,
-and latency constraints.
+<p align="center">
+  <img src="team-photo.png" alt="HydraAI Team" width="700"/>
+</p>
 
-**Status: simulation prototype.** All site data are synthetic and all impact
-figures in the dashboard are **SIMULATED RESULTS**, not measurements from a
-live data center. Cloud, ModelArts, and hardware connections shown in the
-architecture are future integration stages.
+<p align="center">
+  <b>Huawei ICT Competition 2026 Project</b><br>
+  Sustainable AI Infrastructure • Water Optimization • Cloud AI
+</p>
 
-## Project structure
+---
 
-- `index.html` — responsive, dependency-free interactive dashboard.
-- `hydraai.py` — synthetic weather, cooling, routing, and water-use simulator.
-- `forecast.py` — synthetic temperature forecasting experiment.
-- `demo_server.py` — local standard-library web server and API for live
-  simulation runs and model forecasts.
-- `report.py` — simulator comparison chart generator (`results.png`).
-- `test_hydraai.py`, `test_demo_server.py` — simulator and demo API checks.
-- `results.json`, `forecast_results.json` — generated simulation and forecast
-  outputs consumed or referenced by the demo.
+# 🌍 Overview
 
-## Run the interactive demo locally
+AI data centers are becoming the foundation of modern digital society, but their rapid growth creates new environmental challenges — especially water consumption for cooling.
 
-Install NumPy for the forecasting model, then run:
+**HydraAI** is an intelligent water-aware control layer designed to reduce freshwater consumption in AI data centers by combining:
 
-```sh
-python3 -m pip install numpy
+- 🤖 AI-based forecasting
+- 💧 Water-aware cooling optimization
+- ⚡ Energy-aware decision making
+- ☁️ Cloud-based monitoring and simulation
+
+HydraAI predicts cooling requirements and selects optimized strategies while balancing:
+
+- Water consumption
+- Energy overhead
+- Computing reliability
+- Environmental impact
+
+> **Important:** Current results are based on simulation with synthetic data. Hardware deployment and real-world IoT integration are planned as the next development stage.
+
+---
+
+# 🚨 Problem
+
+Modern AI workloads require increasingly large data centers.
+
+Cooling systems consume significant amounts of water, especially in water-stressed regions.
+
+The challenge:
+
+> How can we reduce freshwater usage in AI infrastructure without sacrificing reliability or causing excessive energy consumption?
+
+---
+
+# 💡 Our Solution: HydraAI
+
+HydraAI introduces a **water-aware AI control layer** between AI workloads and data center cooling infrastructure.
+
+The system:
+
+1. Forecasts environmental and cooling demand conditions
+2. Estimates water and energy impact
+3. Optimizes cooling decisions
+4. Provides transparent sustainability metrics
+
+---
+
+# 🧠 Core Innovation
+
+Unlike traditional cooling approaches that optimize only temperature or energy, HydraAI considers:
+
+| Factor | Purpose |
+|-|-|
+| 💧 Water Usage | Reduce freshwater consumption |
+| ⚡ Energy Cost | Avoid excessive energy penalties |
+| 🌡 Temperature | Maintain safe operation |
+| 📊 Forecasting | Predict future cooling demand |
+| 🌍 Water Scarcity | Consider local environmental impact |
+
+---
+
+# 🏗 System Architecture
+
+```
+                 AI Workload Request
+                         |
+                         ↓
+              HydraAI Intelligence Layer
+                         |
+        ---------------------------------
+        |                               |
+        ↓                               ↓
+ Water-Aware Routing          Cooling Optimization
+        |                               |
+        ↓                               ↓
+ Forecasting Model          Control Decision Engine
+        |
+        ↓
+ Huawei Cloud Deployment
+        |
+        ↓
+ Future IoT Cooling System
+```
+
+---
+
+# ☁️ Huawei Cloud Architecture
+
+Current prototype deployment:
+
+```
+User
+ |
+ ↓
+Huawei Cloud ECS
+ |
+ ↓
+HydraAI Demo Dashboard
+ |
+ ↓
+Python Simulation Engine
+ |
+ ↓
+Forecasting Model
+```
+
+Future development:
+
+```
+Sensors / ESP32 / OpenHarmony
+             |
+             ↓
+Huawei IoTDA
+             |
+             ↓
+Huawei Cloud FunctionGraph
+             |
+             ↓
+ModelArts AI Prediction
+             |
+             ↓
+HydraAI Control Layer
+```
+
+---
+
+# 🚀 Features
+
+## ✅ AI Simulation Engine
+
+`hydraai.py`
+
+Simulates:
+
+- Cooling strategies
+- Water consumption
+- Energy impact
+- Optimization decisions
+
+
+## ✅ Forecasting Model
+
+`forecast.py`
+
+Provides:
+
+- Temperature prediction
+- Cooling demand estimation
+- Future optimization input
+
+
+## ✅ Interactive Demo
+
+`index.html`
+
+Provides:
+
+- System explanation
+- Simulation visualization
+- Sustainability metrics
+- Architecture overview
+
+
+## ✅ Automated Testing
+
+`test_hydraai.py`
+
+Validates:
+
+- Simulation correctness
+- Output generation
+- Model behavior
+
+---
+
+# 📊 Simulation Results
+
+⚠️ **Simulation Results Only**
+
+The current prototype uses synthetic weather and site data.
+
+Compared with an always-wet cooling baseline:
+
+| Metric | HydraAI Simulation |
+|-|-|
+| On-site water reduction | up to **47%** |
+| Total water reduction | up to **34%** |
+| Energy constraint | Controlled |
+| Data source | Synthetic simulation |
+
+These results demonstrate the potential of water-aware AI control.
+
+Real hardware testing will be performed in the next development stage.
+
+---
+
+# 📂 Project Structure
+
+```
+HydraAI/
+│
+├── index.html                 # Demo dashboard
+├── hydraai.py                 # Main simulation engine
+├── forecast.py                # Forecasting model
+├── report.py                  # Visualization/report generation
+│
+├── synthetic_weather.csv      # Simulation dataset
+├── results.json               # Simulation outputs
+├── forecast_results.json      # Forecast outputs
+├── results.png                # Generated visualization
+│
+├── test_hydraai.py            # Testing
+├── demo_server.py             # Demo server
+│
+├── README.md
+└── team-photo.png             # Team photo
+```
+
+---
+
+# 🛠 Installation & Running Locally
+
+Clone repository:
+
+```bash
+git clone https://github.com/zamirakhonn/HydraAI.git
+
+cd HydraAI
+```
+
+Create environment:
+
+```bash
+python3 -m venv venv
+
+source venv/bin/activate
+```
+
+Install dependencies:
+
+```bash
+pip install numpy matplotlib
+```
+
+Run simulation:
+
+```bash
+python3 hydraai.py
+```
+
+Run forecasting:
+
+```bash
 python3 forecast.py
-python3 demo_server.py
 ```
 
-Open <http://localhost:8000/>. The controls run the existing Python cooling
-and routing simulator, compare all four strategies, and generate recursive
-next-hour temperature predictions using the model in `forecast.py`. Adjust
-the synthetic time window, weather seed, site, forecast hour, and energy cap.
-All outputs are simulated; no physical cooling equipment is controlled.
+Generate report:
 
-To serve the page without the Python APIs, the static fallback still works:
-
-```sh
-python3 -m http.server 8000
+```bash
+python3 report.py
 ```
 
-In static mode, the demo can show saved annual results and the precomputed
-forecast preview, but custom simulation runs and new forecasts require
-`demo_server.py`. No frontend build, package installation, or framework is
-required.
+Run tests:
 
-To serve on port 80 (for example, in the requested demo setup):
-
-```sh
-sudo python3 -m http.server 80
-```
-
-## Run and test the Python simulations
-
-The core simulator and its test use only the Python standard library. Install
-these optional packages for the chart and forecast scripts:
-
-```sh
-python3 -m pip install matplotlib numpy
-```
-
-Then run:
-
-```sh
-python3 hydraai.py       # creates synthetic_weather.csv and results.json
+```bash
 python3 test_hydraai.py
-python3 test_demo_server.py
-python3 forecast.py      # creates forecast metrics and a saved preview (NumPy)
-python3 report.py        # creates results.png; does not replace index.html
 ```
 
-`hydraai.py` and `forecast.py` operate on synthetic weather. Running them
-regenerates their respective output files. `report.py` creates the annual
-comparison chart; the interactive dashboard remains a separate static page.
-The demo server exposes read-only JSON endpoints at `/api/health`,
-`/api/simulate`, and `/api/forecast`.
+---
 
-## Deploy on Huawei Cloud ECS
+# 🌐 Demo Deployment
 
-1. Create a Linux ECS instance and allow inbound TCP port 80 in its security
-   group. Restrict SSH access to trusted addresses.
-2. Copy the demo files to the instance. The dashboard needs `index.html` and
-   `forecast_results.json`; include the Python sources and other JSON/CSV
-   outputs if you also want to run the simulations there.
-3. SSH to ECS, change to the demo directory, install NumPy for forecasting,
-   then start the app server:
+HydraAI is designed for Huawei Cloud ECS deployment.
 
-   ```sh
-   cd /srv/hydraai
-   python3 -m pip install numpy
-   python3 forecast.py
-   sudo python3 demo_server.py --bind 0.0.0.0 --port 80
-   ```
+Example:
 
-4. Open `http://<ECS-public-IP>/`. For a persistent or public production
-   deployment, put a properly configured web server and HTTPS in front of
-   this competition demo rather than leaving Python's development server
-   exposed.
+```bash
+python3 -m http.server 80
+```
 
-Check ECS costs and release resources when the demonstration is complete.
+The demo can then be accessed through:
 
-## Simulation assumptions
+```
+http://YOUR_SERVER_IP
+```
 
-- Wet cooling uses 2.15 L/kWh; dry cooling adds 0.30–0.74 kWh/kWh.
-- Hybrid cooling is modeled as half wet and half dry.
-- Dry cooling is allowed up to 24 °C; hybrid up to 34 °C.
-- Site scarcity weights are 4 / 2 / 1; electricity uses an assumed 2 L/kWh
-  water intensity at each site.
-- Simulated demand is 1,000 kWh per hour; each site can serve 600 kWh.
-- The dashboard's illustrative CO₂e estimate uses an assumed grid intensity
-  of 0.4 kg CO₂e/kWh and is explicitly not a measured emissions result.
+---
 
-## Future work
+# 🛣 Roadmap
 
-Huawei Cloud decision-service deployment, ModelArts forecast deployment,
-IoT-device telemetry, an ESP32/OpenHarmony cooling test rig, and validation
-with real operational data and safety controls.
-# HydraAI
+## Phase 1 — Software Prototype ✅
+
+✔ Simulation engine  
+✔ Forecasting model  
+✔ Cloud-ready demo  
+
+
+## Phase 2 — Huawei Cloud Integration 🚀
+
+- ECS deployment
+- ModelArts forecasting
+- Cloud dashboard
+
+
+## Phase 3 — Physical Cooling Prototype 🔧
+
+Hardware:
+
+- ESP32/OpenHarmony controller
+- Temperature sensors
+- Water flow sensors
+- Pump
+- Fan
+- Cooling chamber
+
+
+## Phase 4 — Real-World Validation 🌱
+
+- Compare against baseline cooling
+- Measure water savings
+- Evaluate reliability
+
+---
+
+# 👩‍💻 Team
+
+## HydraAI Team
+
+Building sustainable AI infrastructure through cloud, AI, and engineering innovation.
+
+---
+
+# 🏆 Competition
+
+**Huawei ICT Competition 2026**
+
+Project Theme:
+
+> Cutting AI Data Center Water Consumption Through Intelligent Cloud-Based Control
+
+---
+
+# 📜 Disclaimer
+
+HydraAI is currently a research prototype.
+
+All performance improvements shown in this repository are based on simulation using synthetic data and should not be interpreted as real data center measurements.
+
+Hardware integration and real-world testing are future development stages.
+
+---
+
+⭐ If you find this project interesting, please support our journey toward sustainable AI infrastructure.
