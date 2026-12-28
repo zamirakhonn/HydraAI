@@ -12,7 +12,7 @@ from hydraai import SITES, STRATEGIES, summary, weather
 ROOT = Path(__file__).resolve().parent
 ALLOWED_FILES = {"/", "/index.html", "/results.json", "/forecast_results.json"}
 VALID_HOURS = {24, 168, 720, 8760}
-VALID_ENERGY_CAPS = {0.1, 0.3, 0.6, 9.0}
+VALID_ENERGY_CAPS = {0.1, 0.2, 0.3, 0.6, 9.0}
 
 
 @lru_cache(maxsize=32)
@@ -42,7 +42,7 @@ def parse_simulation_query(query):
     try:
         hours = int(_one_value(query, "hours", 8760))
         seed = int(_one_value(query, "seed", 1))
-        energy_cap = float(_one_value(query, "energy_cap", 0.6))
+        energy_cap = float(_one_value(query, "energy_cap", 0.2))
     except ValueError as exc:
         raise ValueError("hours, seed, and energy_cap must be valid numbers") from exc
     if hours not in VALID_HOURS:
@@ -59,7 +59,7 @@ def parse_forecast_query(query):
         seed = int(_one_value(query, "seed", 7))
         hour = int(_one_value(query, "hour", 4700))
         steps = int(_one_value(query, "steps", 6))
-        energy_cap = float(_one_value(query, "energy_cap", 0.6))
+        energy_cap = float(_one_value(query, "energy_cap", 0.2))
     except ValueError as exc:
         raise ValueError("seed, hour, steps, and energy_cap must be valid numbers") from exc
     if not 1 <= seed <= 365:
